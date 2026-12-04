@@ -145,7 +145,7 @@ Track system memory usage and toggle system modules on the fly.
 <tr>
 <td width="50%" valign="top">
 
-### [![repo-icon](https://raw.githubusercontent.com/ppkantorski/ppkantorski/refs/heads/main/.pics/repo-white.svg)](https://github.com/ppkantorski/sys-clk) [sys-clk](https://github.com/ppkantorski/sys-clk) <sub>[![latest](/.github/badges/sys-clk-latest.svg)](https://github.com/ppkantorski/sys-clk/releases/latest) [![download](/.github/badges/static/download.svg)](https://github.com/ppkantorski/sys-clk/releases/latest/download/sys-clk-overlay.ovl)</sub>
+### [![repo-icon](https://raw.githubusercontent.com/ppkantorski/ppkantorski/refs/heads/main/.pics/repo-white.svg)](https://github.com/ppkantorski/sys-clk) [sys-clk-overlay](https://github.com/ppkantorski/sys-clk) <sub>[![latest](/.github/badges/sys-clk-latest.svg)](https://github.com/ppkantorski/sys-clk/releases/latest) [![download](/.github/badges/static/download.svg)](https://github.com/ppkantorski/sys-clk/releases/latest/download/sys-clk-overlay.ovl)</sub>
 Overclock and underclock your Nintendo Switch CPU, GPU, and memory on a per-game and per-docked-state basis (rebuilt on libultrahand with HOC and EOS support).
 
 [![platform](/.github/badges/static/platform-switch.svg)](https://gbatemp.net/forums/nintendo-switch.283/?prefix_id=44)
