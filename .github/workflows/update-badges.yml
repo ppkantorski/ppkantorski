@@ -85,8 +85,8 @@ jobs:
           cp -r .pics _site/pics
 
       - name: Upload the images
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@v5
 
       - name: Publish to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
