@@ -118,7 +118,7 @@ A fully playable Tetris game running as a Nintendo Switch overlay ¯\\\_(ツ)\_/
 <td width="50%" valign="top">
 
 ### [![repo-icon](https://ppkantorski.github.io/ppkantorski/pics/repo-white.svg)](https://github.com/ppkantorski/ovl-sysmodules) [ovl-sysmodules](https://github.com/ppkantorski/ovl-sysmodules) <sub>[![latest](https://ppkantorski.github.io/ppkantorski/badges/ovl-sysmodules-latest.svg)](https://github.com/ppkantorski/ovl-sysmodules/releases/latest) [![download S1](https://ppkantorski.github.io/ppkantorski/badges/static/download-s1.svg)](https://github.com/ppkantorski/ovl-sysmodules/releases/latest/download/ovlSysmodules-nx.zip) [![download S2](https://ppkantorski.github.io/ppkantorski/badges/static/download-s2.svg)](https://github.com/ppkantorski/ovl-sysmodules/releases/latest/download/ovlSysmodules-ounce.zip)</sub>
-Sysmodule manager overlay for Ultrahand Overlay on Switch 1 & 2. Track system memory usage and toggle system modules on the fly.
+Sysmodule manager overlay for Ultrahand Overlay. Track system memory usage and toggle system modules on the fly.
 
 [![platform](https://ppkantorski.github.io/ppkantorski/badges/static/platform-switch-1-2.svg)](https://gbatemp.net/forums/nintendo-switch.283/?prefix_id=44)
 [![language](https://ppkantorski.github.io/ppkantorski/badges/static/language-cpp.svg)](https://github.com/topics/cpp)
