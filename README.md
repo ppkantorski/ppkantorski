@@ -29,7 +29,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### [![repo-icon](https://ppkantorski.github.io/ppkantorski/pics/repo-white.svg)](https://github.com/ppkantorski/Ultrahand-Overlay) [Ultrahand-Overlay](https://github.com/ppkantorski/Ultrahand-Overlay) <sub>[![latest](https://ppkantorski.github.io/ppkantorski/badges/Ultrahand-Overlay-latest.svg)](https://github.com/ppkantorski/Ultrahand-Overlay/releases/latest) [![download](https://ppkantorski.github.io/ppkantorski/badges/static/download.svg)](https://github.com/ppkantorski/Ultrahand-Overlay/releases/latest/download/sdout.zip)</sub>
+### [![repo-icon](https://ppkantorski.github.io/ppkantorski/pics/repo-white.svg)](https://github.com/ppkantorski/Ultrahand-Overlay) [Ultrahand-Overlay](https://github.com/ppkantorski/Ultrahand-Overlay) <sub>[![latest](https://ppkantorski.github.io/ppkantorski/badges/Ultrahand-Overlay-latest.svg)](https://github.com/ppkantorski/Ultrahand-Overlay/releases/latest) [![download S1](https://ppkantorski.github.io/ppkantorski/badges/static/download-s1.svg)](https://github.com/ppkantorski/Ultrahand-Overlay/releases/latest/download/sdout.zip) [![download S2](https://ppkantorski.github.io/ppkantorski/badges/static/download-s2.svg)](https://github.com/ppkantorski/Ultrahand-Overlay/releases/latest/download/sdout-ounce.zip)</sub>
 The fully craft-able Nintendo Switch overlay executor; a versatile ecosystem with its own scripting language for custom package-based system management.
 
 [![platform](https://ppkantorski.github.io/ppkantorski/badges/static/platform-switch-1-2.svg)](https://gbatemp.net/forums/nintendo-switch.283/?prefix_id=44)
@@ -57,7 +57,7 @@ Expanded libtesla + libultra libraries for Switch overlay development. The found
 <tr>
 <td width="50%" valign="top">
 
-### [![repo-icon](https://ppkantorski.github.io/ppkantorski/pics/repo-white.svg)](https://github.com/ppkantorski/nx-ovlloader) [nx-ovlloader](https://github.com/ppkantorski/nx-ovlloader) <sub>[![latest](https://ppkantorski.github.io/ppkantorski/badges/nx-ovlloader-latest.svg)](https://github.com/ppkantorski/nx-ovlloader/releases/latest) [![download](https://ppkantorski.github.io/ppkantorski/badges/static/download.svg)](https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip)</sub>
+### [![repo-icon](https://ppkantorski.github.io/ppkantorski/pics/repo-white.svg)](https://github.com/ppkantorski/nx-ovlloader) [nx-ovlloader](https://github.com/ppkantorski/nx-ovlloader) <sub>[![latest](https://ppkantorski.github.io/ppkantorski/badges/nx-ovlloader-latest.svg)](https://github.com/ppkantorski/nx-ovlloader/releases/latest) [![download S1](https://ppkantorski.github.io/ppkantorski/badges/static/download-s1.svg)](https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip) [![download S2](https://ppkantorski.github.io/ppkantorski/badges/static/download-s2.svg)](https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader-ounce.zip)</sub>
 Host process for loading Nintendo Switch overlay OVLs. The core loader service of the Ultrahand ecosystem, with dynamic heap sizing and auto-relaunch support.
 
 [![platform](https://ppkantorski.github.io/ppkantorski/badges/static/platform-switch-1-2.svg)](https://gbatemp.net/forums/nintendo-switch.283/?prefix_id=44)
@@ -117,10 +117,10 @@ A fully playable Tetris game running as a Nintendo Switch overlay ¯\\\_(ツ)\_/
 <tr>
 <td width="50%" valign="top">
 
-### [![repo-icon](https://ppkantorski.github.io/ppkantorski/pics/repo-white.svg)](https://github.com/ppkantorski/ovl-sysmodules) [ovl-sysmodules](https://github.com/ppkantorski/ovl-sysmodules) <sub>[![latest](https://ppkantorski.github.io/ppkantorski/badges/ovl-sysmodules-latest.svg)](https://github.com/ppkantorski/ovl-sysmodules/releases/latest) [![download](https://ppkantorski.github.io/ppkantorski/badges/static/download.svg)](https://github.com/ppkantorski/ovl-sysmodules/releases/latest/download/ovlSysmodules.ovl)</sub>
+### [![repo-icon](https://ppkantorski.github.io/ppkantorski/pics/repo-white.svg)](https://github.com/ppkantorski/ovl-sysmodules) [ovl-sysmodules](https://github.com/ppkantorski/ovl-sysmodules) <sub>[![latest](https://ppkantorski.github.io/ppkantorski/badges/ovl-sysmodules-latest.svg)](https://github.com/ppkantorski/ovl-sysmodules/releases/latest) [![download S1](https://ppkantorski.github.io/ppkantorski/badges/static/download-s1.svg)](https://github.com/ppkantorski/ovl-sysmodules/releases/latest/download/ovlSysmodules-nx.zip) [![download S2](https://ppkantorski.github.io/ppkantorski/badges/static/download-s2.svg)](https://github.com/ppkantorski/ovl-sysmodules/releases/latest/download/ovlSysmodules-ounce.zip)</sub>
 Track system memory usage and toggle system modules on the fly.
 
-[![platform](https://ppkantorski.github.io/ppkantorski/badges/static/platform-switch.svg)](https://gbatemp.net/forums/nintendo-switch.283/?prefix_id=44)
+[![platform](https://ppkantorski.github.io/ppkantorski/badges/static/platform-switch-1-2.svg)](https://gbatemp.net/forums/nintendo-switch.283/?prefix_id=44)
 [![language](https://ppkantorski.github.io/ppkantorski/badges/static/language-cpp.svg)](https://github.com/topics/cpp)
 [![license](https://ppkantorski.github.io/ppkantorski/badges/static/license-gplv2.svg)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html)
 [![downloads](https://ppkantorski.github.io/ppkantorski/badges/ovl-sysmodules-downloads.svg)](https://somsubhra.github.io/github-release-stats/?username=ppkantorski&repository=ovl-sysmodules&per_page=1000)
@@ -130,7 +130,7 @@ Track system memory usage and toggle system modules on the fly.
 </td>
 <td width="50%" valign="top">
 
-### [![repo-icon](https://ppkantorski.github.io/ppkantorski/pics/repo-white.svg)](https://github.com/ppkantorski/sys-haze) [sys-haze](https://github.com/ppkantorski/sys-haze) <sub>[![latest](https://ppkantorski.github.io/ppkantorski/badges/sys-haze-latest.svg)](https://github.com/ppkantorski/sys-haze/releases/latest) [![download](https://ppkantorski.github.io/ppkantorski/badges/static/download.svg)](https://github.com/ppkantorski/sys-haze/releases/latest/download/sys-haze-nx.zip)</sub>
+### [![repo-icon](https://ppkantorski.github.io/ppkantorski/pics/repo-white.svg)](https://github.com/ppkantorski/sys-haze) [sys-haze](https://github.com/ppkantorski/sys-haze) <sub>[![latest](https://ppkantorski.github.io/ppkantorski/badges/sys-haze-latest.svg)](https://github.com/ppkantorski/sys-haze/releases/latest) [![download S1](https://ppkantorski.github.io/ppkantorski/badges/static/download-s1.svg)](https://github.com/ppkantorski/sys-haze/releases/latest/download/sys-haze-nx.zip) [![download S2](https://ppkantorski.github.io/ppkantorski/badges/static/download-s2.svg)](https://github.com/ppkantorski/sys-haze/releases/latest/download/sys-haze-ounce.zip)</sub>
 Background MTP responder for the Nintendo Switch and Switch 2; browse and copy SD card files from a PC over USB, with its own overlay.
 
 [![platform](https://ppkantorski.github.io/ppkantorski/badges/static/platform-switch-1-2.svg)](https://gbatemp.net/forums/nintendo-switch.283/?prefix_id=44)
