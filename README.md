@@ -32,7 +32,7 @@
 ### [![repo-icon](https://ppkantorski.github.io/ppkantorski/pics/repo-white.svg)](https://github.com/ppkantorski/Ultrahand-Overlay) [Ultrahand-Overlay](https://github.com/ppkantorski/Ultrahand-Overlay) <sub>[![latest](https://ppkantorski.github.io/ppkantorski/badges/Ultrahand-Overlay-latest.svg)](https://github.com/ppkantorski/Ultrahand-Overlay/releases/latest) [![download](https://ppkantorski.github.io/ppkantorski/badges/static/download.svg)](https://github.com/ppkantorski/Ultrahand-Overlay/releases/latest/download/sdout.zip)</sub>
 The fully craft-able Nintendo Switch overlay executor; a versatile ecosystem with its own scripting language for custom package-based system management.
 
-[![platform](https://ppkantorski.github.io/ppkantorski/badges/static/platform-switch.svg)](https://gbatemp.net/forums/nintendo-switch.283/?prefix_id=44)
+[![platform](https://ppkantorski.github.io/ppkantorski/badges/static/platform-switch-1-2.svg)](https://gbatemp.net/forums/nintendo-switch.283/?prefix_id=44)
 [![language](https://ppkantorski.github.io/ppkantorski/badges/static/language-cpp.svg)](https://github.com/topics/cpp)
 [![license](https://ppkantorski.github.io/ppkantorski/badges/static/license-gplv2.svg)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html)
 [![downloads](https://ppkantorski.github.io/ppkantorski/badges/Ultrahand-Overlay-downloads.svg)](https://somsubhra.github.io/github-release-stats/?username=ppkantorski&repository=Ultrahand-Overlay&per_page=1000)
@@ -45,7 +45,7 @@ The fully craft-able Nintendo Switch overlay executor; a versatile ecosystem wit
 ### [![repo-icon](https://ppkantorski.github.io/ppkantorski/pics/repo-white.svg)](https://github.com/ppkantorski/libultrahand) [libultrahand](https://github.com/ppkantorski/libultrahand) <sub>[![latest](https://ppkantorski.github.io/ppkantorski/badges/libultrahand-latest.svg)](https://github.com/ppkantorski/libultrahand/releases/latest) [![download](https://ppkantorski.github.io/ppkantorski/badges/static/download.svg)](https://github.com/ppkantorski/libultrahand/releases/latest/download/libultrahand.zip)</sub>
 Expanded libtesla + libultra libraries for Switch overlay development. The foundational C++ library powering Ultrahand and all compatible overlays.
 
-[![platform](https://ppkantorski.github.io/ppkantorski/badges/static/platform-switch.svg)](https://gbatemp.net/forums/nintendo-switch.283/?prefix_id=44)
+[![platform](https://ppkantorski.github.io/ppkantorski/badges/static/platform-switch-1-2.svg)](https://gbatemp.net/forums/nintendo-switch.283/?prefix_id=44)
 [![language](https://ppkantorski.github.io/ppkantorski/badges/static/language-cpp.svg)](https://github.com/topics/cpp)
 [![license](https://ppkantorski.github.io/ppkantorski/badges/static/license-gplv2.svg)](https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html)
 [![downloads](https://ppkantorski.github.io/ppkantorski/badges/libultrahand-downloads.svg)](https://somsubhra.github.io/github-release-stats/?username=ppkantorski&repository=libultrahand&per_page=1000)
@@ -60,7 +60,7 @@ Expanded libtesla + libultra libraries for Switch overlay development. The found
 ### [![repo-icon](https://ppkantorski.github.io/ppkantorski/pics/repo-white.svg)](https://github.com/ppkantorski/nx-ovlloader) [nx-ovlloader](https://github.com/ppkantorski/nx-ovlloader) <sub>[![latest](https://ppkantorski.github.io/ppkantorski/badges/nx-ovlloader-latest.svg)](https://github.com/ppkantorski/nx-ovlloader/releases/latest) [![download](https://ppkantorski.github.io/ppkantorski/badges/static/download.svg)](https://github.com/ppkantorski/nx-ovlloader/releases/latest/download/nx-ovlloader.zip)</sub>
 Host process for loading Nintendo Switch overlay OVLs. The core loader service of the Ultrahand ecosystem, with dynamic heap sizing and auto-relaunch support.
 
-[![platform](https://ppkantorski.github.io/ppkantorski/badges/static/platform-switch.svg)](https://gbatemp.net/forums/nintendo-switch.283/?prefix_id=44)
+[![platform](https://ppkantorski.github.io/ppkantorski/badges/static/platform-switch-1-2.svg)](https://gbatemp.net/forums/nintendo-switch.283/?prefix_id=44)
 [![language](https://ppkantorski.github.io/ppkantorski/badges/static/language-c.svg)](https://github.com/topics/cpp)
 [![license](https://ppkantorski.github.io/ppkantorski/badges/static/license-isc.svg)](https://github.com/ppkantorski/nx-ovlloader/blob/main/LICENSE.md)
 [![downloads](https://ppkantorski.github.io/ppkantorski/badges/nx-ovlloader-downloads.svg)](https://somsubhra.github.io/github-release-stats/?username=ppkantorski&repository=nx-ovlloader&per_page=1000)
