@@ -64,6 +64,7 @@ STATIC_BADGES = {
     'skill-uiux.svg':        'https://img.shields.io/badge/UI%2FUX-A259FF?style=flat&logo=figma&logoColor=white',
     'download.svg':          'https://img.shields.io/badge/-⬇-2ea043?style=flat',
     'platform-switch.svg':   'https://img.shields.io/badge/platform-Switch-898c8c?logo=C++.svg',
+    'platform-switch-1-2.svg': 'https://img.shields.io/badge/platform-Switch%201%20%7C%202-898c8c?logo=C++.svg',
     'language-c.svg':        'https://img.shields.io/badge/language-C-ba1632?logo=C.svg',
     'language-cpp.svg':      'https://img.shields.io/badge/language-C++-ba1632?logo=C++.svg',
     'language-python.svg':   'https://img.shields.io/badge/language-Python-ba1632?logo=Python.svg',
